@@ -1,0 +1,11 @@
+{
+  "place": "none",
+  "title": "Pane Copy",
+  "palette": [
+    {
+      "title": "Copy Terminal ID",
+      "command": "pane-copy.copy-terminal-id",
+      "words": "pane address clipboard hc read"
+    }
+  ]
+}
